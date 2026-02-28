@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "987886134510",
+    "firebase_url": "https://campusbuggytracking-default-rtdb.firebaseio.com",
+    "project_id": "campusbuggytracking",
+    "storage_bucket": "campusbuggytracking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987886134510:android:92f3365b63293e4f047fff",
+        "android_client_info": {
+          "package_name": "com.example.buggy_driver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP1WP1jb8EwO5DLJWmb4zuiyfsZTrc8w0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
